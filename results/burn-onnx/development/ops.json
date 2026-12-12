@@ -283,16 +283,16 @@
         "domain": "",
         "failed_tests": 3,
         "op_type": "ConstantOfShape",
-        "passed_tests": 96,
-        "skipped_tests": 16,
+        "passed_tests": 97,
+        "skipped_tests": 15,
         "total_tests": 115
     },
     {
         "domain": "",
         "failed_tests": 1,
         "op_type": "Conv",
-        "passed_tests": 53,
-        "skipped_tests": 1,
+        "passed_tests": 54,
+        "skipped_tests": 0,
         "total_tests": 55
     },
     {
@@ -395,8 +395,8 @@
         "domain": "",
         "failed_tests": 4,
         "op_type": "Dropout",
-        "passed_tests": 11,
-        "skipped_tests": 1,
+        "passed_tests": 12,
+        "skipped_tests": 0,
         "total_tests": 16
     },
     {
@@ -523,8 +523,8 @@
         "domain": "",
         "failed_tests": 0,
         "op_type": "Gemm",
-        "passed_tests": 20,
-        "skipped_tests": 1,
+        "passed_tests": 21,
+        "skipped_tests": 0,
         "total_tests": 21
     },
     {
@@ -787,8 +787,8 @@
         "domain": "",
         "failed_tests": 0,
         "op_type": "MaxPool",
-        "passed_tests": 36,
-        "skipped_tests": 1,
+        "passed_tests": 37,
+        "skipped_tests": 0,
         "total_tests": 37
     },
     {
@@ -1107,16 +1107,16 @@
         "domain": "",
         "failed_tests": 0,
         "op_type": "Relu",
-        "passed_tests": 15,
-        "skipped_tests": 1,
+        "passed_tests": 16,
+        "skipped_tests": 0,
         "total_tests": 16
     },
     {
         "domain": "",
         "failed_tests": 2,
         "op_type": "Reshape",
-        "passed_tests": 171,
-        "skipped_tests": 56,
+        "passed_tests": 172,
+        "skipped_tests": 55,
         "total_tests": 229
     },
     {
@@ -1331,8 +1331,8 @@
         "domain": "",
         "failed_tests": 2,
         "op_type": "Softmax",
-        "passed_tests": 120,
-        "skipped_tests": 1,
+        "passed_tests": 121,
+        "skipped_tests": 0,
         "total_tests": 123
     },
     {
