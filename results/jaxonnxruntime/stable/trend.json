@@ -1103,5 +1103,22 @@
                 "version": "1.23.2"
             }
         ]
+    },
+    {
+        "date": "12/26/2026 00:28:00",
+        "failed": 1474,
+        "passed": 559,
+        "skipped": 0,
+        "total_ops": 205,
+        "versions": [
+            {
+                "name": "jaxonnxruntime",
+                "version": "0.3.0"
+            },
+            {
+                "name": "onnx",
+                "version": "1.23.2"
+            }
+        ]
     }
 ]
